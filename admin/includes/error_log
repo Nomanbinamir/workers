@@ -1,0 +1,8 @@
+[20-Dec-2016 11:09:41 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:09:53 Asia/Dubai] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:10:07 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:10:16 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:10:21 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:11:06 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:11:11 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8
+[20-Dec-2016 11:11:27 Asia/Dubai] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home1/servu/public_html/admin/includes/classes/log.class.php on line 8

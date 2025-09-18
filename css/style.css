@@ -1,0 +1,843 @@
+/* Custom Stylesheet */
+/**
+ * Use this file to override Materialize files so you can update
+ * the core Materialize files in the future
+ *
+ * Made By MaterializeCSS.com
+ */
+/*
+nav ul a,
+nav .brand-logo {
+  color: #444;
+}
+*/
+
+body {
+    /*background:url(../img/background-circles.jpg)  no-repeat;
+    background-position: top center;
+    background-size:cover;
+    background-attachment:fixed;*/
+    color:#124e91;
+}
+
+a {
+  color: #047bc1;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:hover{
+  color: #124E91;
+  cursor: url(../img/brand-cursor.png), default;
+}
+
+
+button:hover{
+color: #124E91;
+  cursor: url(../img/brand-cursor.png), default !important;
+}
+
+
+p {
+  line-height: 1.5rem;
+}
+
+.button-collapse {
+  color: #154182;
+}
+
+
+nav{
+  background: #FFF;
+  height: 82px;
+}
+
+.topmenu li{
+  padding: 0!important;
+}
+.social{
+padding: 8px 4px 1px 4px !important;
+}
+nav ul a {
+    font-size: 14px;
+    color:#00aeef;
+    padding: 9px 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul a:hover {
+  color:#00aeef;
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+nav a.active,
+nav a.active:hover{
+  background-color:#124e91;
+  color: #FFF;
+  
+}
+
+nav ul li.active,
+nav ul li.active > a {
+    background-color: #124e91;
+     color: #FFF!important;
+}
+
+nav .brand-logo {
+    position: absolute;
+    color: #fff;
+    float: left;
+}
+
+
+nav .button-collapse {
+    margin-left: 20px;
+    margin-top: 13px;
+}
+
+.dropdown-content li > a, .dropdown-content li > span {
+    font-size: 14px;
+    color: #0196DA;
+    display: block;
+    line-height: 22px;
+    padding: 14px 16px;
+}
+.dropdown-content li > a:hover{
+  background: rgba(0, 126, 190, 0.05);
+}
+.dropdown-content li:hover, .dropdown-content li.active, .dropdown-content li.selected {
+   background-color: rgba(0, 0, 0, 0.04);
+}
+.navbar-fixed {
+    height: 70px;
+}
+.noBMargin{ margin-bottom: 0;}
+.marB10{ margin-bottom: 10px;}
+.marB40{ margin-bottom: 40px;}
+
+.servicesSameHeight{ min-height: 90px; }
+.teamSameHeight{ min-height: 200px;}
+
+#about-submenu{margin-top: 10px;}
+#about-submenu nav{
+  height: 70px;
+  padding:0 35px;
+  background: #124E91;
+}
+#about-submenu nav ul li{
+  line-height:60px;
+}
+#about-submenu nav ul a {
+    color: #FFF;
+    padding: 6px 20px 0px;
+}
+#about-submenu nav ul a:hover{
+   border-bottom: 4px solid #FFF;
+}
+#about-submenu li a.sub-active,
+#about-submenu li a.sub-active:hover {
+    border-bottom: 4px solid #00AEEF;
+}
+
+.side-nav a {
+    color: #444;
+    display: block;
+    font-size: 1rem;
+    height: 48px;
+    line-height: 48px;
+    padding: 0 30px;
+}
+
+.parallax-container {
+  min-height: 380px;
+  line-height: 0;
+  height: auto;
+  color: rgba(255,255,255,.9);
+}
+  .parallax-container .section {
+    width: 100%;
+  }
+
+
+.dateOnTable{
+  position: absolute;
+  right: 0;
+  margin-right: 20px;
+}
+
+@media only screen and (max-width : 992px) {
+
+.quotesW {
+    min-height: 220px !important;
+}
+
+.vdo{
+width: 276px !important;
+height: 208px !important;
+}
+
+.hidem{
+display: none !important;
+}
+  .parallax-container .section {
+    position: absolute;
+    top: 40%;
+  }
+  #index-banner .section {
+    top: 10%;
+  }
+}
+
+@media only screen and (max-width : 600px) {
+  #index-banner .section {
+    top: 0;
+  }
+}
+
+.img-card{
+height: 173px;
+padding: 5px;    max-height: 250px;overflow: hidden;
+
+}
+.qoute-img{
+height: 164px !important;
+}
+
+.icon-block {
+  padding: 0 15px;
+}
+.icon-block .material-icons {
+  font-size: inherit;
+}
+
+footer.page-footer {
+  margin: 0;
+}
+
+
+.ticker-container {
+  height: 60px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  padding: 0 25px;
+  /*background-color: white;
+  color: black;*/
+}
+.ticker-container .ticker-caption {
+  height: 50%;
+  width: 100%;
+  display: table;
+  position: absolute;
+  z-index: 1;
+}
+.ticker-container .ticker-caption p {
+  height: inherit;
+  width: inherit;
+  display: table-cell;
+  vertical-align: middle;
+  font-weight: bold;
+  background: #FFF;
+  text-align: left;
+}
+.ticker-container ul {
+  list-style: none;
+  padding: 0;
+  height: auto;
+}
+.ticker-container ul div {
+  overflow: hidden;
+  position: absolute;
+  z-index: 0;
+  display: inline;
+  min-width: 100%;
+  left: 0;
+  height: 50%;
+  transition: 0.25s ease-in-out;
+}
+.ticker-container ul div.ticker-active {
+  top: 30px;
+}
+.ticker-container ul div.not-active {
+  top: 60px;
+}
+.ticker-container ul div.remove {
+  top: 0;
+}
+.ticker-container ul div li {
+  padding: 5px 0;
+}
+
+
+#home{
+  margin-top: 20px;
+}
+
+
+.card {
+    position: relative;
+    margin: 0.5rem 0 1rem 0;
+    background-color: #fff;
+    transition: box-shadow .25s;
+    border-radius: 10px;
+}
+
+.card .card-content {
+    /* padding: 20px; */
+    padding: 0 0 0 0;
+    border-radius: 7px 7px;
+
+}
+.withBorder{ border: 2px solid #a3a1a2;}
+.text-alignment {
+ text-align: left !important;
+padding-left: 20px !important;
+}
+.card .card-content .card-title {
+    line-height: 48px;
+}
+.card .card-title {
+    font-size: 14px;
+    font-weight: 300;
+    background: #047bc1;
+    display: block;
+    border-radius: 7px 7px 0 0;
+    /*padding-left: 20px;
+    padding-right: 20px;*/
+    color: #FFF;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: 'texb';
+text-align:center;
+}
+.card-content ul {
+    padding: 0 20px;
+
+}
+
+.card .card-image img {
+    display: block;
+    border-radius: 7px 7px 0 0;
+    position: relative;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+.ftexi {font-family: 'texi';}
+.ftexb {font-family: 'texb';}
+
+.lightBlue {
+    background: #FFF; /*#D7E8F1;*/
+}
+.blueBg{
+  background: #047bc1;
+}
+.royalBlueBg{
+  background: #124e91;
+}
+ /*
+    When creating your CSS selector,
+    change "brown" to something of your choosing
+    */
+    .waves-effect.waves-royal-blue .waves-ripple {
+     /* The alpha value allows the text and background color
+     of the button to still show through. */
+      background-color: #124e91;
+    }
+
+    .btn, .btn-large {
+      text-decoration: none;
+      color: #fff;
+      background-color: #124e91;
+      text-align: center;
+      letter-spacing: .5px;
+      transition: .2s ease-out;
+      cursor: pointer;
+    }
+
+    .btn:hover, .btn-large:hover {
+      background-color: #00aeef;
+    }
+
+input[type=date]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    display: none;
+}
+
+    input:not([type]):focus:not([readonly]), input[type=text]:focus:not([readonly]), input[type=password]:focus:not([readonly]), input[type=email]:focus:not([readonly]), input[type=url]:focus:not([readonly]), input[type=time]:focus:not([readonly]), input[type=date]:focus:not([readonly]), input[type=datetime]:focus:not([readonly]), input[type=datetime-local]:focus:not([readonly]), input[type=tel]:focus:not([readonly]), input[type=number]:focus:not([readonly]), input[type=search]:focus:not([readonly]), textarea.materialize-textarea:focus:not([readonly]) {
+      border-bottom: 1px solid #00aeef;
+      box-shadow: 0 1px 0 0 #00aeef;
+    }
+
+    .input-field label {
+      color: #184183;
+    }
+
+    .input-field .prefix.active {
+      color: #00aeef;
+    }
+
+    input:not([type]):focus:not([readonly]) + label,
+    input[type=text]:focus:not([readonly]) + label,
+    input[type=password]:focus:not([readonly]) + label,
+    input[type=email]:focus:not([readonly]) + label,
+    input[type=url]:focus:not([readonly]) + label,
+    input[type=time]:focus:not([readonly]) + label,
+    input[type=date]:focus:not([readonly]) + label,
+    input[type=datetime]:focus:not([readonly]) + label,
+    input[type=datetime-local]:focus:not([readonly]) + label,
+    input[type=tel]:focus:not([readonly]) + label,
+    input[type=number]:focus:not([readonly]) + label,
+    input[type=search]:focus:not([readonly]) + label,
+    textarea.materialize-textarea:focus:not([readonly]) + label {
+      color: #00aeef;
+    }
+
+.darkBg{
+  background: #184183;
+}
+.darkBg:hover{
+  background: #047bc1;
+}
+.hotJobsW{
+  position: relative;
+  min-height: 300px;
+  text-align: center;
+}
+.imgSearchBg{
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+}
+.imgSearchBg img{
+    max-height: 440px;
+    max-width: 387px;
+}
+.hotJobsC {
+    padding: 12% 0 0 0;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    margin-left: -3%;
+}
+.hjobsW{
+    min-height: 488px;
+    padding: 0 10px;
+    background: url(../img/circles.gif) no-repeat center center;
+    background-size: 540px;
+    /*margin-top: -30px;*/
+    position: relative;
+}
+.hjobsW ul li a{
+  font-size: 16px;
+}
+.hjobsWdate{
+    margin-top: -25px;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+.hotjobtext{
+  font-size: 20px;
+}
+
+.vdo{
+
+width: 468px;
+height: 369px;
+overflow: hidden;
+}
+.hotjobslist{
+  width: 50%;
+  margin: 0 auto 0 30%;
+}
+.size-card img{
+width:100%;
+}
+.hotjobslist ul,
+.hotjobslist ul li{
+  list-style-type: decimal;
+}
+.quotesW {
+    min-height: 380px;
+    padding: 0 10px;
+    background: #FFF;
+    border: 2px solid #A3A1A2;
+}
+.customHR{
+  width:50%;
+  padding: 0;
+  border: none;
+  border-top: 1px solid #ccc;
+  color: #ccc;
+  text-align: center;
+}
+.customHR:after {
+    content: "§";
+    display: inline-block;
+    position: relative;
+    top: -16px;
+    font-size: 10px;
+    padding: 0 0.25em;
+    background: white;
+}
+.noPadding {
+    padding: 0!important;
+}
+
+.withPadding {
+    padding: 20px 20px;
+}
+.fa-2 {
+    font-size: 1.75em;
+}
+.fa-3 {
+    font-size: 3em;
+}
+
+.hotJobsList {
+    padding: 0 20px 20px;
+    width: 100%;
+}
+.hotJobsList p{
+  margin:0;
+  padding: 0;
+}
+.hotJobsList ul{
+  margin-top: 7px;
+}
+.hotJobsList li{
+  padding: 5px;
+}
+
+img.video-img {
+    border-radius: 7px 7px!important;
+}
+
+i.right {
+    float: right;
+    margin-left: 0;
+}
+
+#ourClientsW {
+    padding: 20px 20px 0;
+    text-align: center;
+    width: 100%;
+    display: block;
+    overflow-y: scroll;
+    position: relative;
+    max-height: 330px;
+    margin: 0 0 10px 0;
+}
+#ourClientsW  li{
+  width: 48%;
+  display: inline-block;
+}
+
+.ourClientsG  li{
+  width: 100% !important;
+  display: inline-block;
+}
+
+.gov-site {
+      height: 123px !important;
+    padding: 12px 12px 0 !important;
+    
+
+}
+table.highlight > tbody > tr:hover {
+    background-color: #B1E4F5;
+}
+.tableW{
+  padding: 0 20px;
+  max-height:430px;
+  overflow-y: scroll;
+}
+
+.fixme{
+  table-layout: fixed;
+  border-collapse:collapse;
+}
+
+body.inner-page-w{
+    background:url(../img/inner-pages-bg.jpg)  no-repeat;
+    background-position: bottom right;
+    background-size:cover;
+    background-attachment:fixed;
+}
+
+.page-content-w{
+  margin:25px 25px 0 25px;
+}
+
+.flag-card{
+
+padding: 5px;
+max-height: 350px;
+overflow: hidden;
+
+}
+.upper{ text-transform: uppercase;}
+
+.paddingLR{ padding: 0 40px; }
+.padding20{ padding: 20px!important; }
+.padding0-20 {padding: 0 20px 10px!important;}
+
+
+h1 {
+    font-size: 2.5rem;
+    line-height: 100%;
+    margin: 1rem 0 2rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5rem;
+    line-height: 100%;
+    margin: 1.46rem 0 1.168rem 0;
+}
+
+h3 {
+    font-size: 1.25rem;
+    line-height: 100%;
+    margin: 1.46rem 0 1.168rem 0;
+}
+
+h4 {
+    font-size: 1rem;
+    line-height: 150%;
+    margin: 1.14rem 0 0.912rem 0;
+}
+
+.contact-h4{
+  margin: .25rem 0 0 0;
+}
+
+.services-summary,
+.services-summary li{
+    list-style-type: disc;
+    padding-left: 10px;
+    list-style-position: outside;
+    margin-left: 10px;
+}
+
+@media(min-width: 500px) {
+
+.hjobsW{
+   
+    margin-top: -54px !important;
+   
+}
+
+  .ticker-container {
+    height: 30px;
+    text-align: left;
+  }
+  .ticker-container .ticker-caption {
+    height: 100%;
+    width: 140px;
+    background: url('./ticker-caption-bg.png');
+  }
+  .ticker-container .ticker-caption p {
+    text-align: left;
+  }
+  .ticker-container ul {
+    margin-left: 170px;
+    height: 100%;
+  }
+  .ticker-container ul div {
+    height: 100%;
+    left: 168px;
+  }
+  .ticker-container ul div.ticker-active {
+    top: 0;
+  }
+  .ticker-container ul div.not-active {
+    top: 60px;
+  }
+  .ticker-container ul div.remove {
+    top: -30px;
+  }
+
+}
+
+
+@media only screen and(min-width: 601px){
+  .navbar-fixed {
+      height: 80px;
+  }
+}
+
+@media only screen and(min-width: 768px){
+.hjobsW{
+   
+    margin-top: -8px !important;
+   
+}
+
+  html {
+      font-size: 15px;
+  }
+  h1 {
+    text-align: left;
+  }
+  .imgSearchBg img{
+    height: 470px;
+  }
+  /*.hotJobsW{
+    min-height: 400px;
+  }
+  .hotJobsC{
+    padding: 80px 40px 0 20px;
+    margin-top: -470px;
+  }*/
+
+  nav ul a {
+    padding: 9px 18px;
+  }
+  /*.hotJobsC {
+    padding: 27px 0 0 0!important;
+    margin-left: -3%;
+  }*/
+}
+
+
+@media  only screen and (max-width:1750px) and (min-width:  800px)  {
+.tableW{
+  max-height:385px;
+ 
+}
+
+#ourClientsW {
+   
+    max-height: 352px;
+   
+}
+
+.height-coming{
+
+        height: 121px;
+}
+
+
+}
+
+@media  only screen and (max-width:2500px) and (min-width:  1900px)  {
+.tableW{
+  max-height:366px;
+ 
+}
+.visionbox{
+height:146px; 
+}
+}
+@media  only screen and (max-width:1900px) and (min-width:  1750px)  {
+.tableW{
+  max-height:400px;
+ 
+}
+
+#ourClientsW {
+   
+    max-height: 380px;
+   
+}
+.height-coming{
+
+        height: 136px;
+}
+
+}
+
+
+
+@media  only screen and (max-width: 1600px) and (min-width: 1450px)  {
+.img-card{
+height: 164px;
+padding: 5px;    max-height: 250px;overflow: hidden;
+
+}
+
+.qoute-img{
+height: 156px !important;
+}
+}
+
+@media  only screen and (max-width: 1680px) and (min-width: 1600px)  {
+.vdo{
+width: 530px;
+height: 369px;
+overflow: hidden;
+}
+}
+
+@media  only screen and (max-width: 1850px) and (min-width: 1680px)  {
+.vdo{
+width: 550px;
+height: 369px;
+overflow: hidden;
+}
+}
+
+
+@media  only screen and (max-width: 1920px) and (min-width: 1850px)  {
+.vdo{
+width: 565px;
+height: 369px;
+overflow: hidden;
+}
+}
+
+
+@media  only screen and (max-width: 1400px) and (min-width: 1350px)  {
+.img-card {
+    height: 196px;
+    padding: 12px;
+    max-height: 250px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+
+
+}
+
+
+@media  only screen and (max-width: 1350px) and (min-width: 1250px)  {
+.img-card {
+   height: 189px;
+padding: 12px;
+max-height: 250px;
+overflow: hidden;
+   
+}
+.height-coming {
+    height: 105px !important;
+}
+.tableW {
+    max-height: 386px;
+}
+.flag-card{
+
+max-height: 350px;
+overflow: hidden;
+
+
+}
+}
+
+@media(min-width: 768px){
+  h1{text-align: left;}
+}
+
+@media only screen and (max-width: 800px){
+  nav .brand-logo {
+      left:50%;
+      -webkit-transform: translateX(-50%);
+      transform: translateX(-50%);
+  }
+}

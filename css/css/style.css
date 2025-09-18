@@ -1,0 +1,364 @@
+/* Custom Stylesheet */
+/**
+ * Use this file to override Materialize files so you can update
+ * the core Materialize files in the future
+ *
+ * Made By MaterializeCSS.com
+ */
+/*
+nav ul a,
+nav .brand-logo {
+  color: #444;
+}
+*/
+
+body {
+    background: rgba(142, 195, 218, 0.7);
+}
+
+a {
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:hover{
+  cursor:zoom-in;
+  color: #163E84;
+}
+
+p {
+  line-height: 2rem;
+}
+
+.button-collapse {
+  color: #154182;
+}
+
+nav{
+  background: #FFF;
+  height: 82px;
+}
+
+nav ul a {
+    font-size: 13px;
+    color: #0196DA;
+    padding: 9px 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav ul a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+nav a.active,
+nav a.active:hover{
+  background-color:rgb(0, 126, 190);
+  color: #FFF;
+  cursor: default;
+}
+
+
+nav .button-collapse {
+    margin-left: 20px;
+    margin-top: 13px;
+}
+
+.navbar-fixed {
+    height: 70px;
+}
+
+.side-nav a {
+    color: #444;
+    display: block;
+    font-size: 1rem;
+    height: 48px;
+    line-height: 48px;
+    padding: 0 30px;
+}
+
+.parallax-container {
+  min-height: 380px;
+  line-height: 0;
+  height: auto;
+  color: rgba(255,255,255,.9);
+}
+  .parallax-container .section {
+    width: 100%;
+  }
+
+
+.dateOnTable{
+  position: absolute;
+  right: 0;
+  margin-right: 20px;
+}
+
+@media only screen and (max-width : 992px) {
+  .parallax-container .section {
+    position: absolute;
+    top: 40%;
+  }
+  #index-banner .section {
+    top: 10%;
+  }
+}
+
+@media only screen and (max-width : 600px) {
+  #index-banner .section {
+    top: 0;
+  }
+}
+
+.icon-block {
+  padding: 0 15px;
+}
+.icon-block .material-icons {
+  font-size: inherit;
+}
+
+footer.page-footer {
+  margin: 0;
+}
+
+
+.ticker-container {
+  height: 60px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  padding: 0 25px;
+  /*background-color: white;
+  color: black;*/
+}
+.ticker-container .ticker-caption {
+  height: 50%;
+  width: 100%;
+  display: table;
+  position: absolute;
+  z-index: 1;
+}
+.ticker-container .ticker-caption p {
+  height: inherit;
+  width: inherit;
+  display: table-cell;
+  vertical-align: middle;
+  font-weight: bold;
+  background: #FFF;
+  text-align: left;
+}
+.ticker-container ul {
+  list-style: none;
+  padding: 0;
+  height: auto;
+}
+.ticker-container ul div {
+  overflow: hidden;
+  position: absolute;
+  z-index: 0;
+  display: inline;
+  min-width: 100%;
+  left: 0;
+  height: 50%;
+  transition: 0.25s ease-in-out;
+}
+.ticker-container ul div.ticker-active {
+  top: 30px;
+}
+.ticker-container ul div.not-active {
+  top: 60px;
+}
+.ticker-container ul div.remove {
+  top: 0;
+}
+.ticker-container ul div li {
+  padding: 5px 0;
+}
+
+
+#home{
+  margin-top: 20px;
+}
+
+
+.card {
+    position: relative;
+    margin: 0.5rem 0 1rem 0;
+    background-color: #fff;
+    transition: box-shadow .25s;
+    border-radius: 10px;
+}
+
+.card .card-content {
+    /* padding: 20px; */
+    padding: 0 0 0 0;
+    border-radius: 10px 10px;
+}
+
+.card .card-content .card-title {
+    line-height: 48px;
+}
+.card .card-title {
+    font-size: 15px;
+    font-weight: 300;
+    background: #007ebe;
+    display: block;
+    border-radius: 10px 10px 0 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #FFF;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.card-content ul {
+    padding: 0 20px 20px;
+}
+
+.card .card-image img {
+    display: block;
+    border-radius: 10px 10px 0 0;
+    position: relative;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.lightBlue {
+    background: #FFF; /*#D7E8F1;*/
+}
+.blueBg{
+  background: #007EBE;
+}
+.darkBg{
+  background: #184183;
+}
+.darkBg:hover{
+  background: #007EBE;
+}
+.hotJobsW{
+  position: relative;
+  min-height: 300px;
+  text-align: center;
+}
+.imgSearchBg{
+  position: relative;
+  z-index: 0;
+}
+.imgSearchBg img{
+  height: 340px;
+}
+.hotJobsC {
+    padding: 90px 0 0 0;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    margin-top: -395px;
+}
+.hotJobsDate{
+  color
+}
+
+.quotesW {
+    min-height: 380px;
+    padding: 0 40px;
+    background: #FFF;
+}
+
+.noPadding {
+    padding: 0!important;
+}
+
+.withPadding {
+    padding: 20px 20px;
+}
+
+.fa-3 {
+    font-size: 3em;
+}
+
+.hotJobsList {
+    padding: 0 20px 20px;
+}
+.hotJobsList p{
+  margin:0;
+  padding: 0;
+}
+.hotJobsList ul{
+  margin-top: 7px;
+}
+.hotJobsList li{
+  padding: 5px;
+}
+
+img.video-img {
+    border-radius: 10px 10px!important;
+}
+
+#ourClientsW {
+    padding: 20px 20px 0;
+    text-align: center;
+    width: 100%;
+    display: block;
+}
+#ourClientsW  li{
+  width: 49%;
+  display: inline-block;
+} 
+table.highlight > tbody > tr:hover {
+    background-color: #B1E4F5;
+}
+
+@media (min-width: 500px) {
+  .ticker-container {
+    height: 30px;
+    text-align: left;
+  }
+  .ticker-container .ticker-caption {
+    height: 100%;
+    width: 140px;
+    background: url('./ticker-caption-bg.png');
+  }
+  .ticker-container .ticker-caption p {
+    text-align: left;
+  }
+  .ticker-container ul {
+    margin-left: 170px;
+    height: 100%;
+  }
+  .ticker-container ul div {
+    height: 100%;
+    left: 170px;
+  }
+  .ticker-container ul div.ticker-active {
+    top: 0;
+  }
+  .ticker-container ul div.not-active {
+    top: 30px;
+  }
+  .ticker-container ul div.remove {
+    top: -30px;
+  }
+}
+
+
+@media only screen and (min-width: 601px){
+.navbar-fixed {
+    height: 80px;
+}
+
+@media only screen and (min-width: 768px){
+  .imgSearchBg img{
+    height: 470px;
+  }
+  .hotJobsW{
+    min-height: 400px;
+  }
+  .hotJobsC{
+    padding: 80px 40px 0 20px;
+    margin-top: -470px;
+  }
+}
